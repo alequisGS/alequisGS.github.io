@@ -12,6 +12,7 @@
 \usepackage{enumitem}
 \usepackage{tabularx}
 \usepackage{hyperref}
+\usepackage{microtype}
 
 \definecolor{cvteal}{HTML}{0B635B}
 \definecolor{cvnavy}{HTML}{17324D}
@@ -22,7 +23,7 @@
   colorlinks=true,
   urlcolor=cvteal,
   linkcolor=cvteal,
-  pdftitle={Alex Gomez CV},
+  pdftitle={Curriculum Vitae - Alex Junior Gomez Saltachin},
   pdfauthor={Alex Junior Gomez Saltachin}
 }
 
@@ -30,9 +31,9 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{2.5pt}
 \emergencystretch=2em
-\sloppy
 \setlist[itemize]{leftmargin=*, itemsep=1.5pt, topsep=2pt}
 \renewcommand{\labelitemi}{--}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 
 \newcommand{\cvsection}[1]{%
   \vspace{6pt}
@@ -47,7 +48,7 @@
 
 \begin{center}
   {\Huge\bfseries\color{cvnavy} Alex Junior Gomez Saltachin}\\[3pt]
-  PhD student in Mathematics, PUC-Rio\\[3pt]
+  PhD candidate in Mathematics, PUC-Rio \(\cdot\) expected 2027\\[3pt]
   \href{mailto:alex.gomez@pucp.edu.pe}{alex.gomez@pucp.edu.pe}
   \quad|\quad \href{https://alequisgs.github.io}{alequisgs.github.io}
   \quad|\quad \href{https://github.com/alequisGS}{github.com/alequisGS}\\
@@ -56,65 +57,70 @@
 \end{center}
 
 \vspace{3pt}
-\begin{tabularx}{\textwidth}{|X|X|X|}
-\hline
+{\color{cvrule}\hrule height 0.5pt}\vspace{4pt}
+\begin{tabularx}{\textwidth}{@{}Y@{\hspace{10pt}}Y@{\hspace{10pt}}Y@{}}
 \textbf{\color{cvteal}Research areas} &
 \textbf{\color{cvteal}Current focus} &
 \textbf{\color{cvteal}Research output} \\
-Algebraic geometry, mirror symmetry, derived categories, Fano and log del Pezzo geometry &
-Big quantum cohomology, Gromov--Witten theory, and categorical invariants for log del Pezzo surfaces, especially \(X_{10}\subset\mathbb P(1,2,3,5)\) &
-Two 2026 arXiv preprints; one submitted to \emph{Advances in Geometry} \\
-\hline
+Algebraic geometry, derived categories, mirror symmetry, Fano and log del Pezzo geometry, hyperk\"ahler varieties &
+\(\mathbb Q\)-Gorenstein deformations, categorical invariants, quantum periods, Fourier--Mukai kernels, and extended Mukai lattices &
+Four single-authored preprints (2026), one submitted to \emph{Advances in Geometry}
 \end{tabularx}
+\vspace{4pt}{\color{cvrule}\hrule height 0.5pt}
 
 \cvsection{Profile}
-I am a PhD student in Mathematics at PUC-Rio working at the interface of algebraic geometry and mirror symmetry, particularly on Fano and log del Pezzo surfaces. My recent work develops the categorical side of this geometry through derived categories, exceptional collections, Brauer groups, and categorical invariants. My current research also develops the enumerative side, with particular interest in big quantum cohomology and Gromov--Witten theory for log del Pezzo surfaces, using \(X_{10}\subset\mathbb P(1,2,3,5)\) as a central example. Landau--Ginzburg models, periods, and mirror symmetry provide a bridge between these directions.
+I am a PhD candidate in Mathematics at PUC-Rio working on singular Fano varieties, principally log del Pezzo surfaces with cyclic quotient singularities, and on derived equivalences between hyperk\"ahler varieties. I study how bounded derived categories of coherent sheaves and exceptional collections interact with \(\mathbb Q\)-Gorenstein deformation theory, Fano polygons, quantum periods, and Landau--Ginzburg mirror models. I am also interested in the integral structures carried by derived categories, including Euler pairings, Brauer classes, and extended Mukai lattices. A central example is the quasismooth degree-ten hypersurface \(X_{10}\subset\mathbb P(1,2,3,5)\) in weighted projective three-space. I am a FAPERJ Nota 10 Excellence Scholar.
 
-\textbf{Research advisor:} Sergey Galkin, currently on sabbatical. \textbf{Co-advisor:} Vasily Golyshev. \textbf{Official PhD advisor at PUC-Rio:} Nicolau Saldanha.
+\textbf{Advisor:} Nicolau C. Saldanha. \textbf{Co-advisor:} Vasily Golyshev. \textbf{Earlier doctoral supervision:} Sergey Galkin.
 
 \cvsection{Education}
 \begin{itemize}
-  \cvitem{\textbf{PhD in Mathematics}, PUC-Rio, Brazil, 2023--present. Research advisor: Sergey Galkin, currently on sabbatical. Co-advisor: Vasily Golyshev. Official PhD advisor at PUC-Rio: Nicolau Saldanha.}
-  \cvitem{\textbf{MSc in Mathematics}, Pontificia Universidad Catolica del Peru, 2019. Thesis: \emph{Modular Forms}.}
-  \cvitem{\textbf{BSc in Mathematics}, Pontificia Universidad Catolica del Peru, 2015. First Class Honors. Thesis: \emph{Elliptic Curves: Mordell--Weil, Roth and Siegel Theorems}.}
+  \cvitem{\textbf{PhD in Mathematics}, Pontif\'icia Universidade Cat\'olica do Rio de Janeiro (PUC-Rio), Brazil, 2023--present. Expected 2027.}
+  \cvitem{\textbf{MSc in Mathematics}, Pontificia Universidad Cat\'olica del Per\'u, 2019. Thesis: \emph{Modular Forms}.}
+  \cvitem{\textbf{BSc in Mathematics}, Pontificia Universidad Cat\'olica del Per\'u, 2015. First Class Honors. Thesis: \emph{Elliptic Curves: Mordell--Weil, Roth and Siegel Theorems}.}
 \end{itemize}
 
-\cvsection{Preprints}
+\cvsection{Publications and preprints}
 \begin{itemize}
+  \cvitem{\textbf{\emph{Derived categories of log del Pezzo surfaces with \(\frac{1}{3}(1,1)\) singularities}}. \href{https://arxiv.org/abs/2606.18238}{arXiv:2606.18238}, 2026. \submissiontag}
   \cvitem{\textbf{\emph{Categorical genus for log del Pezzo surfaces with cyclic quotient singularities}}. \href{https://arxiv.org/abs/2609.13102}{arXiv:2609.13102}, 2026.}
-  \cvitem{\textbf{\emph{Derived categories and Brauer groups of log del Pezzo surfaces with \(1/3(1,1)\) singularities}}. \href{https://arxiv.org/abs/2606.18238}{arXiv:2606.18238}, 2026. \submissiontag}
+  \cvitem{\textbf{\emph{Conjecture B for \(X_{10}\) and its genus-two mirror}}. Preprint, 2026.}
+  \cvitem{\textbf{\emph{Orientation rigidity for Markman and Hartlieb--Shah Fourier--Mukai kernels}}. Preprint, 2026.}
 \end{itemize}
 
 \cvsection{Work in progress}
 \begin{itemize}
   \cvitem{\emph{A Seven-Parameter Landau--Ginzburg Mirror for the Cubic Surface}.}
+  \cvitem{\emph{Orbifold Gamma Classes and Cyclotomic Periods}.}
 \end{itemize}
 
 \cvsection{Honors and fellowships}
 \begin{itemize}
   \cvitem{\textbf{FAPERJ Nota 10 Excellence Scholarship}, Rio de Janeiro, Brazil, 2024--present.}
-  \cvitem{First Class Honors, BSc in Mathematics, Pontificia Universidad Catolica del Peru, 2015.}
+  \cvitem{First Class Honors, BSc in Mathematics, Pontificia Universidad Cat\'olica del Per\'u, 2015.}
 \end{itemize}
 
 \cvsection{Selected research talks and posters}
 \begin{itemize}
-  \cvitem{\emph{Brauer--Manin and a log del Pezzo surface}, Pontificia Universidad Catolica de Chile, 2026.}
-  \cvitem{\emph{Exceptional Collections for Canonical Stacks of Log del Pezzo Surfaces with \(1/3(1,1)\)-Singularities}, poster, RGAS Summer School, Zaragoza, Spain, 2026.}
-  \cvitem{\emph{Periods in Homological Mirror Symmetry and Kloosterman Motives}, ICTP, 2025.}
-  \cvitem{\emph{A Tentative Relationship Between Homological Mirror Symmetry and Arithmetic Geometry}, Arithmetic and p-adic Geometry in Chile, 2024.}
+  \cvitem{\emph{Full Exceptional Collections of Log del Pezzo Surfaces with \(\frac{1}{3}(1,1)\) Singularities}, RTAA Seminar, IME--USP, S\~ao Paulo, October 2026; GeoAlgCompL Seminar, Universidade Federal Fluminense, Niter\'oi, October 2026; Algebra Seminar, Universidade Federal do Rio de Janeiro, October 2026.}
+  \cvitem{\emph{Exceptional Collections of Log del Pezzo Surfaces}, Moscow Graduate Students Seminar, online, October 2026.}
+  \cvitem{\emph{Brauer--Manin and a log del Pezzo surface}, Pontificia Universidad Cat\'olica de Chile, 2026.}
+  \cvitem{\emph{Exceptional Collections for Canonical Stacks of Log del Pezzo Surfaces with \(\frac{1}{3}(1,1)\) Singularities}, poster, RGAS Summer School, Zaragoza, Spain, 2026.}
 \end{itemize}
 
+\newpage
 \cvsection{Teaching}
 \begin{itemize}
+  \cvitem{Teaching assistant, \emph{Introdu\c{c}\~ao \`a An\'alise}, PUC-Rio, 2026; monitor, \emph{Estruturas Alg\'ebricas I}, PUC-Rio, 2026.}
   \cvitem{Graduate instructor and teaching assistant at PUC-Rio and PUCP, 2013--2026.}
   \cvitem{Courses taught or assisted include Linear Algebra, Algebra, Real Analysis, Complex Analysis, Calculus, and Mathematics for Economists.}
 \end{itemize}
 
-\newpage
 \cvsection{Academic service and seminar organization}
 \begin{itemize}
-  \cvitem{\textbf{Organizer}, \href{https://alequisgs.github.io/etale-cohomology-seminar-2026-/}{Etale Cohomology Seminar 2026}, a five-week online reading and discussion seminar following Daniel Litt's course \emph{Etale Cohomology and the Weil Conjectures}.}
-  \cvitem{Teaching assistant for \emph{Metodos explicitos de Chabauty: un punto de vista computacional a los puntos racionales}, AGRA V, Popayan, Colombia, 2026.}
+  \cvitem{\textbf{Organizer}, \href{https://alequisgs.github.io/etale-cohomology-seminar-2026-/}{\'Etale Cohomology Seminar 2026}, a five-week online reading and discussion seminar following Daniel Litt's course \emph{\'Etale Cohomology and the Weil Conjectures}.}
+  \cvitem{Co-organizer, Homotopy Learning Seminar, with Sergei Burkin, 2026.}
+  \cvitem{Teaching assistant for \emph{M\'etodos expl\'icitos de Chabauty: un punto de vista computacional a los puntos racionales}, AGRA V, Popay\'an, Colombia, 2026.}
   \cvitem{One of the typesetters, with Mohamed Aliouane, for Masha Vlasenko's lecture notes \emph{Hypergeometric Functions} in the ICTP Number Theory and Physics Proceedings, in progress.}
   \cvitem{Co-founder and organizer of the 38 Movimientos Seminar; co-organizer of the Meetings on Arithmetic and Algebraic Number Theory Seminar.}
 \end{itemize}
@@ -124,7 +130,7 @@ I am a PhD student in Mathematics at PUC-Rio working at the interface of algebra
   \cvitem{Rutgers Symplectic Summer School, Rutgers University, New Brunswick, USA, 2026.}
   \cvitem{RGAS Summer School: Mirror Symmetry and Homological Methods in Algebraic Geometry, Zaragoza, Spain, 2026.}
   \cvitem{GARLAT: Latin American School in Arithmetic Geometry, Santiago, Chile, 2026.}
-  \cvitem{AGRA V: School on Arithmetic, Groups and Analysis, Popayan, Colombia, 2026.}
+  \cvitem{AGRA V: School on Arithmetic, Groups and Analysis, Popay\'an, Colombia, 2026.}
   \cvitem{ICTP School and Workshop on Explicit Arithmetic Geometry, Trieste, Italy, 2025.}
   \cvitem{The Mordell Conjecture 100 Years Later, MIT, USA, 2024; ICTP String-Math, Trieste, Italy, 2024; CIMPA ELGA, 2024.}
 \end{itemize}
