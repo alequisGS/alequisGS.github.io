@@ -1,7 +1,7 @@
 \begin{minipage}[t]{0.49\textwidth}
 \centering
-\begin{tikzpicture}[x=0.72cm,y=0.72cm,font=\small]
-  \useasboundingbox (-2.1,-2) rectangle (7.6,5.7);
+\begin{tikzpicture}[x=0.82cm,y=0.82cm,font=\small]
+  \useasboundingbox (-2.2,-2.1) rectangle (5.8,5.7);
   \node at (2.4,5.35) {(a) Original polygon $P$};
   \draw[step=1,gray!20,very thin] (-1.3,-1.3) grid (4.3,3.3);
   \draw[gray!70,dashed] (0,0)--(-1,3) (0,0)--(4,3);
@@ -25,8 +25,8 @@
 \end{minipage}\hfill
 \begin{minipage}[t]{0.49\textwidth}
 \centering
-\begin{tikzpicture}[x=0.72cm,y=0.72cm,font=\small]
-  \useasboundingbox (-2.1,-2) rectangle (7.6,5.7);
+\begin{tikzpicture}[x=0.82cm,y=0.82cm,font=\small]
+  \useasboundingbox (-2.2,-2.1) rectangle (5.8,5.7);
   \node at (2.4,5.35) {(b) First crepant subdivision};
   \fill[orange!22] (0,0)--(-1,3)--(2,3)--cycle;
   \fill[blue!9] (0,0)--(2,3)--(4,3)--cycle;
@@ -50,8 +50,8 @@
 \medskip
 \begin{minipage}[t]{0.49\textwidth}
 \centering
-\begin{tikzpicture}[x=0.72cm,y=0.72cm,font=\small]
-  \useasboundingbox (-2.1,-2) rectangle (7.6,5.7);
+\begin{tikzpicture}[x=0.82cm,y=0.82cm,font=\small]
+  \useasboundingbox (-2.2,-2.1) rectangle (5.8,5.7);
   \node at (2.4,5.35) {(c) Second crepant subdivision};
   \fill[blue!9] (0,0)--(-1,3)--(1,3)--cycle;
   \fill[orange!22] (0,0)--(1,3)--(4,3)--cycle;
@@ -74,10 +74,10 @@
 \begin{minipage}[t]{0.49\textwidth}
 \centering
 \begin{tikzpicture}[x=1cm,y=1cm,font=\small]
-  \useasboundingbox (-1.3,-1.44) rectangle (5.68,4.1);
-  \node at (2.15,3.85) {(d) Mutation and lattice equivalence};
+  \useasboundingbox (-1.3,-1.1) rectangle (5.68,4.3);
+  \node at (2.15,4.0) {(d) Mutation and lattice equivalence};
   \node at (0,3.1) {$P\rightsquigarrow P'$};
-  \begin{scope}[x=0.48cm,y=0.48cm,yshift=0.4cm]
+  \begin{scope}[x=0.58cm,y=0.58cm]
     \draw[step=1,gray!20,very thin] (-1.2,-1.2) grid (1.2,3.2);
     \draw[thick] (-1,3)--(1,3)--(1,-1)--(0,-1)--cycle;
     \foreach \horizontal/\vertical in {-1/3,1/3,1/-1,0/-1}
@@ -87,8 +87,8 @@
     \node[below right] at (1,-1) {$(1,-1)$};
     \node[below left] at (0,-1) {$(0,-1)$};
   \end{scope}
-  \draw[->,thick] (1.05,1.65)--(2.35,1.65) node[midway,above] {$M$};
-  \begin{scope}[x=0.48cm,y=0.48cm,xshift=3.7cm,yshift=0.4cm]
+  \draw[->,thick] (1.2,1.65)--(2.25,1.65) node[midway,above] {$M$};
+  \begin{scope}[x=0.58cm,y=0.58cm,xshift=3.45cm]
     \draw[step=1,gray!20,very thin] (-1.2,-1.2) grid (1.2,6.2);
     \draw[thick] (1,0)--(0,-1)--(-1,2)--(-1,6)--cycle;
     \foreach \horizontal/\vertical in {1/0,0/-1,-1/2,-1/6}
@@ -99,14 +99,5 @@
     \node[left] at (-1,6) {$(-1,6)$};
     \node[right] at (0.25,4.8) {$P_6^{(4)}$};
   \end{scope}
-  \node at (2.15,-1) {$M=\begin{pmatrix}-1&0\\3&1\end{pmatrix}$};
 \end{tikzpicture}
 \end{minipage}
-
-\smallskip
-{\small
-\[
-\boxed{(g_{\mathrm{cat}},g_{\mathrm{cat}}^{\mathrm{qG}},g_{\mathrm{MMLP}})=(6,3,3)},
-\qquad 6\xrightarrow[\delta=3]{T\text{-content}}3=3.
-\]
-}
